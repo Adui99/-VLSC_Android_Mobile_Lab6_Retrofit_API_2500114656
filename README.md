@@ -33,11 +33,18 @@ Trường Cao đẳng Văn Lang Sài Gòn (VLSC)
 - **RecyclerView (1.4.0)**
 
 ## Minh chứng thử nghiệm (Screenshots)
-*Danh sách sản phẩm*
-<img width="634" height="852" alt="image" src="https://github.com/user-attachments/assets/d2ec588c-a058-4055-8e5e-352f824d10aa" />
-*Chi tiết sản phẩm*
-<img width="632" height="853" alt="image" src="https://github.com/user-attachments/assets/4f3e0c20-6453-417d-a67b-992fd985b130" />
-*Báo lỗi mạng*
-<img width="629" height="846" alt="image" src="https://github.com/user-attachments/assets/8d9f83cc-8be1-4ea9-931e-f812949efd49" />
+
+### 1. Danh sách sản phẩm
+<img width="634" alt="Danh sách sản phẩm" src="https://github.com/user-attachments/assets/d2ec588c-a058-4055-8e5e-352f824d10aa" />
+
+<br/>
+
+### 2. Chi tiết sản phẩm
+<img width="632" alt="Chi tiết sản phẩm" src="https://github.com/user-attachments/assets/4f3e0c20-6453-417d-a67b-992fd985b130" />
+
+<br/>
+
+### 3. Báo lỗi mạng
+<img width="629" alt="Báo lỗi mạng" src="https://github.com/user-attachments/assets/8d9f83cc-8be1-4ea9-931e-f812949efd49" />
 
 
