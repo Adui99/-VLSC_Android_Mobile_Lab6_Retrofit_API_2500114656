@@ -9,14 +9,18 @@ Trường Cao đẳng Văn Lang Sài Gòn (VLSC)
 - **Lớp**: VLSC
 
 ## 📌 Tính năng ứng dụng
-- Fetch dữ liệu sản phẩm từ FakeStoreAPI (`https://fakestoreapi.com/products`) thông qua **Retrofit 2** và **Gson Converter**.
-- Áp dụng kiến trúc **MVVM** (Model - View - ViewModel) kết hợp với **Kotlin Coroutines** (`Dispatchers.IO` và `viewModelScope`).
-- Logging HTTP Request/Response bằng **OkHttp LoggingInterceptor** ở mức BODY.
-- Load ảnh sản phẩm bất đồng bộ bằng thư viện **Coil**.
-- Xử lý trạng thái UI hoàn chỉnh:
-  - Hiển thị `ProgressBar` trong lúc tải dữ liệu.
-  - Hiển thị `RecyclerView` danh sách sản phẩm khi thành công.
-  - Hiển thị màn hình báo lỗi (`layoutError`) kèm nút **Thử lại** (`btnRetry`) khi mất kết nối mạng.
+- **Màn hình chính (MainActivity)**:
+  - Fetch danh sách sản phẩm từ FakeStoreAPI (`https://fakestoreapi.com/products`) thông qua **Retrofit 2** và **Gson Converter**.
+  - Áp dụng kiến trúc **MVVM** (Model - View - ViewModel) kết hợp **Kotlin Coroutines** (`Dispatchers.IO` và `viewModelScope`).
+  - Logging HTTP Request/Response bằng **OkHttp LoggingInterceptor** ở mức BODY.
+  - Load ảnh sản phẩm bất đồng bộ bằng thư viện **Coil**.
+  - Xử lý đầy đủ các trạng thái UI: `ProgressBar` tải dữ liệu, `RecyclerView` hiển thị danh sách, `layoutError` với nút **Thử lại** khi không có kết nối mạng.
+
+- **Bài tập mở rộng - Màn hình Chi tiết Sản phẩm (DetailActivity)**:
+  - Khi người dùng bấm chọn 1 sản phẩm trong `RecyclerView`, truyền `product.id` qua Intent tới `DetailActivity`.
+  - Gọi API chi tiết sản phẩm với annotation `@GET("products/{id}")` và `@Path("id")`.
+  - Hiển thị mô tả chi tiết sản phẩm (`description`), danh mục (`category`), cùng số sao và số lượt đánh giá (`rating`).
+  - Xử lý nút quay lại (Back Action) trên thanh tiêu đề và trạng thái tải/lỗi độc lập.
 
 ## 🛠️ Công nghệ & Thư viện sử dụng
 - **Kotlin** & **Android SDK (API 24+)**
@@ -29,4 +33,4 @@ Trường Cao đẳng Văn Lang Sài Gòn (VLSC)
 - **RecyclerView (1.4.0)**
 
 ## 📷 Minh chứng thử nghiệm (Screenshots)
-*(Thêm hình ảnh minh chứng màn hình danh sách sản phẩm và trạng thái thông báo lỗi khi không có mạng)*
+*(Thêm hình ảnh minh chứng màn hình danh sách sản phẩm, màn hình chi tiết sản phẩm và trạng thái thông báo lỗi khi không có mạng)*
