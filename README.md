@@ -5,10 +5,10 @@ Môn học: Phát triển Ứng dụng Di động Tích hợp AI
 Trường Cao đẳng Văn Lang Sài Gòn (VLSC)  
 
 ## Thông tin sinh viên
+- **Họ tên**: Hoàng Khương Duy
 - **MSSV**: 2500114656
-- **Lớp**: VLSC
 
-## 📌 Tính năng ứng dụng
+## Tính năng ứng dụng
 - **Màn hình chính (MainActivity)**:
   - Fetch danh sách sản phẩm từ FakeStoreAPI (`https://fakestoreapi.com/products`) thông qua **Retrofit 2** và **Gson Converter**.
   - Áp dụng kiến trúc **MVVM** (Model - View - ViewModel) kết hợp **Kotlin Coroutines** (`Dispatchers.IO` và `viewModelScope`).
@@ -22,7 +22,7 @@ Trường Cao đẳng Văn Lang Sài Gòn (VLSC)
   - Hiển thị mô tả chi tiết sản phẩm (`description`), danh mục (`category`), cùng số sao và số lượt đánh giá (`rating`).
   - Xử lý nút quay lại (Back Action) trên thanh tiêu đề và trạng thái tải/lỗi độc lập.
 
-## 🛠️ Công nghệ & Thư viện sử dụng
+## Công nghệ & Thư viện sử dụng
 - **Kotlin** & **Android SDK (API 24+)**
 - **ViewBinding**
 - **Retrofit 2.11.0** & **Gson Converter**
@@ -32,5 +32,12 @@ Trường Cao đẳng Văn Lang Sài Gòn (VLSC)
 - **KotlinX Coroutines Android (1.9.0)**
 - **RecyclerView (1.4.0)**
 
-## 📷 Minh chứng thử nghiệm (Screenshots)
-*(Thêm hình ảnh minh chứng màn hình danh sách sản phẩm, màn hình chi tiết sản phẩm và trạng thái thông báo lỗi khi không có mạng)*
+## Minh chứng thử nghiệm (Screenshots)
+*Danh sách sản phẩm*
+<img width="634" height="852" alt="image" src="https://github.com/user-attachments/assets/d2ec588c-a058-4055-8e5e-352f824d10aa" />
+*Chi tiết sản phẩm*
+<img width="632" height="853" alt="image" src="https://github.com/user-attachments/assets/4f3e0c20-6453-417d-a67b-992fd985b130" />
+*Báo lỗi mạng*
+<img width="629" height="846" alt="image" src="https://github.com/user-attachments/assets/8d9f83cc-8be1-4ea9-931e-f812949efd49" />
+
+
